@@ -1,7 +1,7 @@
 # PaperDesk
 **Ultra-Lightweight Win32 Live Wallpaper & Taskbar Engine for Windows 11**
 
-PaperDesk is a minimal, high-performance Windows 11 desktop customization utility built in Python. By separating the background rendering daemon from a composable Tkinter dashboard UI, PaperDesk delivers hardware-accelerated video wallpapers (`libmpv` + `D3D11VA`) and custom taskbar transparency (`Clear`, `Blur`, `Acrylic`) while keeping idle RAM usage around **~4–15 MB** and **0.0% idle CPU**.
+PaperDesk is a minimal, high-performance Windows 11 desktop customization utility built in Python. By separating the background rendering daemon from a composable Tkinter dashboard UI, PaperDesk delivers hardware-accelerated video wallpapers (`libmpv` + `D3D11VA`) and custom taskbar transparency (`Clear`, `Blur`, `Acrylic`) while keeping idle RAM usage around **~40-80 MB** and **0.0%-4% idle CPU**.
 
 ---
 
